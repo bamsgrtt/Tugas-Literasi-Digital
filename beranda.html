@@ -1,0 +1,223 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Beranda Sederhana</title>
+  <style>
+    :root{
+      --bg:#0f1724;
+      --card:#0b1220;
+      --accent:#ffcc00;
+      --text:#e6eef8;
+      --muted:#9fb0c8;
+      --radius:12px;
+      font-family: Inter, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+    }
+
+    *{box-sizing:border-box}
+    html,body{height:100%}
+    body{
+      margin:0;
+      background:linear-gradient(180deg,#071022 0%, #0f1724 100%);
+      color:var(--text);
+      -webkit-font-smoothing:antialiased;
+      -moz-osx-font-smoothing:grayscale;
+      line-height:1.5;
+    }
+
+    .container{
+      max-width:1100px;
+      margin:0 auto;
+      padding:28px;
+    }
+
+    /* Header */
+    header{
+      display:flex;
+      align-items:center;
+      justify-content:space-between;
+      gap:16px;
+      margin-bottom:32px;
+    }
+    .brand{
+      display:flex;
+      gap:12px;
+      align-items:center;
+      text-decoration:none;
+      color:var(--text);
+    }
+    .logo{
+      width:48px;
+      height:48px;
+      background:linear-gradient(135deg,var(--accent),#ff9f1c);
+      border-radius:10px;
+      display:flex;
+      align-items:center;
+      justify-content:center;
+      font-weight:700;
+      color:#10202a;
+      box-shadow:0 6px 18px rgba(0,0,0,0.4);
+      font-size:18px;
+    }
+    nav a{
+      color:var(--muted);
+      text-decoration:none;
+      margin-left:18px;
+      font-weight:600;
+    }
+    nav a:hover{color:var(--text)}
+
+    /* Hero */
+    .hero{
+      display:grid;
+      grid-template-columns:1fr 380px;
+      gap:28px;
+      align-items:center;
+      margin-bottom:36px;
+    }
+    .hero-card{
+      background:linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01));
+      border-radius:var(--radius);
+      padding:28px;
+      box-shadow: 0 8px 30px rgba(2,6,23,0.7);
+      border:1px solid rgba(255,255,255,0.03);
+    }
+    .hero h1{margin:0 0 10px 0; font-size:28px}
+    .hero p{margin:0 0 18px 0; color:var(--muted)}
+    .cta{
+      display:inline-block;
+      background:var(--accent);
+      color:#0b1220;
+      padding:10px 16px;
+      border-radius:10px;
+      font-weight:700;
+      text-decoration:none;
+      box-shadow:0 6px 18px rgba(255,204,0,0.12);
+    }
+
+    /* Quick info card */
+    .info{
+      background:linear-gradient(180deg,#071426,#07182a);
+      border-radius:var(--radius);
+      padding:20px;
+      text-align:center;
+      border:1px solid rgba(255,255,255,0.02);
+    }
+    .info h3{margin:0 0 6px 0}
+    .info p{margin:0;color:var(--muted)}
+
+    /* Section fitur */
+    .features{
+      display:grid;
+      grid-template-columns:repeat(3,1fr);
+      gap:18px;
+      margin-bottom:36px;
+    }
+    .feature{
+      background:var(--card);
+      border-radius:12px;
+      padding:18px;
+      border:1px solid rgba(255,255,255,0.02);
+    }
+    .feature h4{margin:0 0 8px 0}
+    .feature p{margin:0;color:var(--muted);font-size:14px}
+
+    /* Footer */
+    footer{
+      display:flex;
+      justify-content:space-between;
+      align-items:center;
+      gap:12px;
+      padding:18px 0 40px 0;
+      border-top:1px solid rgba(255,255,255,0.02);
+      color:var(--muted);
+      font-size:14px;
+    }
+
+    /* Responsif */
+    @media (max-width:920px){
+      .hero{grid-template-columns:1fr}
+      .features{grid-template-columns:repeat(2,1fr)}
+    }
+    @media (max-width:600px){
+      header{flex-direction:column;align-items:flex-start}
+      nav a{margin-left:8px}
+      .features{grid-template-columns:1fr}
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <a class="brand" href="#">
+        <div class="logo">BR</div>
+        <div>
+          <div style="font-weight:800">Beranda</div>
+          <div style="font-size:12px;color:var(--muted)">Situs contoh sederhana</div>
+        </div>
+      </a>
+
+      <nav aria-label="Main navigation">
+        <a href="#about">Tentang</a>
+        <a href="#layanan">Layanan</a>
+        <a href="#kontak">Kontak</a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div class="hero-card">
+          <h1>Selamat datang di Beranda Sederhana</h1>
+          <p>Template ini ringan, responsif, dan mudah dikustom. Cocok untuk tugas, portofolio kecil, atau latihan HTML/CSS.</p>
+          <a class="cta" href="#layanan">Lihat Layanan</a>
+        </div>
+
+        <aside class="info">
+          <h3>Informasi Singkat</h3>
+          <p>Siap dipakai: ubah teks, ganti warna, tambahkan gambar.</p>
+          <p style="margin-top:10px;font-weight:700;color:var(--text)">Hubungi: +62 812-3456-7890</p>
+        </aside>
+      </section>
+
+      <section id="layanan" style="margin-bottom:28px">
+        <h2 style="margin-bottom:12px">Layanan Kami</h2>
+        <div class="features">
+          <div class="feature">
+            <h4>Desain Responsif</h4>
+            <p>Tampilan yang menyesuaikan layar desktop maupun mobile tanpa ribet.</p>
+          </div>
+          <div class="feature">
+            <h4>Konten Mudah Edit</h4>
+            <p>Semua teks ada di file HTML; cukup buka dengan editor teks lalu simpan.</p>
+          </div>
+          <div class="feature">
+            <h4>Ringan & Cepat</h4>
+            <p>Tanpa library eksternal, loading lebih cepat dan lebih sederhana.</p>
+          </div>
+        </div>
+      </section>
+
+      <section id="about" style="margin-bottom:28px">
+        <h2 style="margin-bottom:10px">Tentang Halaman Ini</h2>
+        <p style="color:var(--muted)">Halaman dibuat sebagai contoh beranda sederhana. Kamu bisa mengganti logo, warna utama (lihat variabel CSS di awal), serta menambahkan gambar atau link eksternal bila perlu.</p>
+      </section>
+
+      <section id="kontak" style="margin-bottom:20px">
+        <h2 style="margin-bottom:10px">Kontak</h2>
+        <p style="color:var(--muted)">Untuk pertanyaan atau kerja sama, kirim email ke <strong>halo@contoh.com</strong> atau telepon ke nomor yang tertera di info singkat.</p>
+      </section>
+    </main>
+
+    <footer>
+      <div>© <span id="tahun"></span> Beranda Sederhana</div>
+      <div>Made with ☕ & HTML</div>
+    </footer>
+  </div>
+
+  <script>
+    // Pasang tahun secara otomatis
+    document.getElementById('tahun').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
